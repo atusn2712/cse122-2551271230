@@ -18,7 +18,7 @@ body {
     color: var(--trang);
     background: linear-gradient(160deg, var(--vang-1), var(--vang-2));
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-    overflow: hidden; /* khung ôm trọn ảnh nổi */
+    overflow: hidden; 
 }
 
 h1 {
@@ -43,7 +43,6 @@ p {
     border-radius: 4px;
 }
 
-/* Màn hình nhỏ: ảnh không nổi nữa, chiếm cả chiều ngang */
 @media (max-width: 600px) {
     .banner {
         padding: 20px;
