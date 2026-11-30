@@ -1,0 +1,75 @@
+:root {
+    --xanh-dam: #0b3d5c;
+    --xanh-nhat: #7ec8e3;
+    --xanh-bien: #0a5c8a;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, "Times New Roman", serif;
+    background: linear-gradient(180deg, var(--xanh-nhat), var(--xanh-bien));
+}
+
+.bai-viet {
+    width: 820px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    display: flow-root; /* khung ôm trọn ảnh nổi */
+}
+
+h1 {
+    margin: 0 0 18px;
+    text-align: center;
+    color: var(--xanh-dam);
+}
+
+.sapo {
+    margin: 0 0 18px;
+    padding: 14px 18px;
+    background: var(--xanh-dam);
+    color: #FFFFFF;
+    font-style: italic;
+    border-radius: 6px;
+}
+
+.than-bai {
+    margin: 0 0 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Chữ cái đầu rơi (drop cap) */
+.than-bai::first-letter {
+    float: left;
+    padding: 0.1rem 0.4rem 0 0;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.85;
+    color: var(--xanh-dam);
+}
+
+.anh-noi {
+    float: right;
+    width: 260px;
+    margin: 0 0 12px 18px;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 0 0 14px;
+    }
+}
