@@ -1,0 +1,50 @@
+:root {
+    --xanh: #0033CC;
+    --do: #D40000;
+    --nen-khung: #FFFDE7;
+    --vien: #9E9E9E;
+    --nen-tieu-de: #FFD9E6;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 24px;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.khung-tho {
+    width: 640px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 24px;
+    text-align: center;
+    background: var(--nen-khung);
+    border: 1px solid var(--vien);
+}
+
+h1 {
+    margin: 0 0 20px;
+    padding: 6px 0;
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--do);
+    background: var(--nen-tieu-de);
+}
+
+.kho {
+    margin: 0;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.xanh { color: var(--xanh); }
+.do   { color: var(--do); }
+
+hr {
+    width: 55%;
+    margin: 16px auto;
+    border: 0;
+    border-top: 1px solid var(--xanh);
+}
