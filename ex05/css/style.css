@@ -1,0 +1,40 @@
+:root {
+    --hong-dam: #C2185B;
+    --hong: #FFC0CB;
+    --xanh-duong: #0000EE;
+}
+
+h1 {
+    color: var(--hong-dam);
+    font-size: 26px;
+    text-align: center;
+    margin: 0 22px;
+}
+
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+
+.nhan-muc {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 16px;
+    background: var(-- hong);
+}
+
+ul.ds-vuong {
+    line-height: 1.9;
+    list-style-type: square;
+}
+
+ul.ds-tron {
+    line-height: 1.9;
+    list-style-type: circle;
+}
+
+.ban-quyen {
+    align-items: center;
+    color: var(--xanh-duong);
+}
