@@ -1,0 +1,61 @@
+:root {
+    --kem-am: #FAF3E0;
+    --cam-dam: #E65100;
+    --trang: #FFFFFF;
+    --kem-nhat: #FDF8EF;
+    --mau-ke-ngang: #E0D6C2;
+}
+
+.banner {
+    background-color: var(--kem-am);
+}
+
+h1 {
+    color: var(--cam-dam);
+    text-align: center;
+    font-size: 26px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+
+table { 
+    border-collapse: collapse;
+    width: 100%;
+    background-color: var(--trang);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+thead {
+    background-color: var(--cam-dam);
+    color: var(--trang);
+    padding: 9px 12px;
+}
+
+.cot-thu-tu {
+    width: 60px;
+}
+
+
+.cot-mon-an {
+    text-align: left;
+}
+
+.so-thu-tu {
+    text-align: center;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: var(--trang);   
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--kem-nhat); 
+}
+
+tbody td {
+    border-bottom: 1px solid var(--mau-ke-ngang);
+}
