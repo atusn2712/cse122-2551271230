@@ -1,0 +1,117 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  background: #eef2f7;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.the-form header {
+  background: #0f766e;
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 13px;
+}
+
+form {
+  padding: 20px 26px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong {
+  margin-bottom: 16px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #334155;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #FFFFFF;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #0f766e;
+  border-color: #0f766e;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.dong-nut {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: #0f766e;
+  color: #FFFFFF;
+}
+
+.nut-nhap-lai {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+@media (max-width: 560px) {
+  .dong-2-cot { grid-template-columns: 1fr; gap: 0; }
+}
