@@ -21,7 +21,7 @@ body {
     max-width: 100%;
     box-sizing: border-box;
     padding: 28px;
-    background: rgba(255, 255, 255, 0.95);
+    background: #FFFFFF;
     border-radius: 10px;
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
     display: flow-root; /* khung ôm trọn ảnh nổi */
