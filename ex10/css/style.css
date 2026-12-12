@@ -15,7 +15,7 @@ body {
   color: var(--text);
 }
 
-.the-form {
+.contact-card {
   width: 660px;
   max-width: 100%;
   margin: 0 auto;
@@ -25,18 +25,18 @@ body {
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
 }
 
-.the-form header {
+.contact-card header {
   background: var(--primary);
   color: #FFFFFF;
   padding: 20px 26px;
 }
 
-.the-form header h1 {
+.contact-card header h1 {
   margin: 0 0 4px;
   font-size: 22px;
 }
 
-.the-form header p {
+.contact-card header p {
   margin: 0;
   font-size: 13px;
 }
@@ -45,17 +45,17 @@ form {
   padding: 20px 26px 26px;
 }
 
-.dong-2-cot {
+.form-row-2col {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
 }
 
-.truong {
+.field {
   margin-bottom: 16px;
 }
 
-.truong label {
+.field label {
   display: block;
   margin-bottom: 6px;
   font-size: 13px;
@@ -88,7 +88,7 @@ textarea {
   resize: vertical;
 }
 
-.dong-checkbox {
+.checkbox-row {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -96,7 +96,7 @@ textarea {
   font-size: 14px;
 }
 
-.dong-nut {
+.button-row {
   display: flex;
   gap: 12px;
 }
@@ -109,18 +109,18 @@ button {
   cursor: pointer;
 }
 
-.nut-gui {
+.btn-submit {
   background: var(--primary);
   color: #FFFFFF;
 }
 
-.nut-nhap-lai {
+.btn-reset {
   background: var(--border);
   color: #334155;
 }
 
 @media (max-width: 560px) {
-  .dong-2-cot { grid-template-columns: 1fr; gap: 0; }
+  .form-row-2col { grid-template-columns: 1fr; gap: 0; }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -129,11 +129,11 @@ button {
     --text: #e2e8f0;
   }
 
-  .the-form {
+  .contact-card {
     background: #1a2431;
   }
 
-  .truong label {
+  .field label {
     color: #cbd5e1;
   }
 
