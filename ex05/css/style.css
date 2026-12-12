@@ -13,26 +13,26 @@ h1 {
     color: var(--hong-dam);
     font-size: 26px;
     text-align: center;
-    margin: 0 22px;
+    margin: 0;
 }
 
-.bo-cuc-2-cot {
+.two-column-layout {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
 }
 
-.cot-trai {
+.left-column {
     margin: 0;
 }
 
-.anh {
+.photo {
     display: block;
     max-width: 100%;
     height: auto;
 }
 
-.nhan-muc {
+.section-title {
     display: inline-block;
     margin-top: 0;
     padding: 4px 10px;
@@ -40,37 +40,36 @@ h1 {
     background: var(--hong);
 }
 
-ul.ds-vuong {
+ul.square-list {
     line-height: 1.9;
     list-style-type: square;
 }
 
-ul.ds-tron {
+ul.circle-list {
     line-height: 1.9;
     list-style-type: circle;
 }
 
-.ban-quyen {
+.copyright {
     color: var(--xanh-duong);
     text-align: center;
 }
 
-.ban-quyen a {
+.copyright a {
     color: var(--xanh-duong);
 }
 
 @media (max-width: 640px) {
-    .bo-cuc-2-cot {
+    .two-column-layout {
         grid-template-columns: 1fr;
         gap: 16px;
     }
 
-    .cot-trai {
+    .left-column {
         justify-self: center;
     }
 
     h1 {
         font-size: 22px;
-        margin: 0 0 16px;
     }
 }
