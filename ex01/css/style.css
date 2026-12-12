@@ -14,7 +14,7 @@ body {
     font-family: "Times New Roman", Times, serif;
 }
 
-.khung-tho {
+.poem-frame {
     width: 640px;
     max-width: 100%;
     box-sizing: border-box;
@@ -33,14 +33,14 @@ h1 {
     background: var(--nen-tieu-de);
 }
 
-.kho {
+.stanza {
     margin: 0;
     font-style: italic;
     line-height: 1.7;
 }
 
-.xanh { color: var(--xanh); }
-.do   { color: var(--do); }
+.stanza--blue { color: var(--xanh); }
+.stanza--red { color: var(--do); }
 
 hr {
     width: 55%;
@@ -54,7 +54,7 @@ hr {
         padding: 12px;
     }
 
-    .khung-tho {
+    .poem-frame {
         padding: 16px;
     }
 
@@ -63,7 +63,7 @@ hr {
         margin: 0 -16px 20px;
     }
 
-    .kho {
+    .stanza {
         line-height: 1.6;
     }
 }
