@@ -28,6 +28,15 @@ ex04/
 2. Giữ nguyên cấu trúc thư mục `ex04/` như trên.
 3. Mở `ex04/index.html` trực tiếp bằng trình duyệt.
 
+Hoặc chạy bằng dòng lệnh:
+
+```bash
+git clone https://github.com/atusn2712/cse122-2551271230.git
+cd cse122-2551271230
+python -m http.server 8000
+# mở http://localhost:8000/ex04/
+```
+
 Hoặc chạy bằng VS Code + extension Live Server: chuột phải vào `index.html` → **Open with Live Server**.
 
 ## Nội dung kỹ thuật
