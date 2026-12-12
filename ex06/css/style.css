@@ -6,7 +6,8 @@
     --mau-ke-ngang: #E0D6C2;
 }
 
-.banner {
+body {
+    margin: 0;
     background-color: var(--kem-am);
 }
 
@@ -29,7 +30,7 @@ table {
     box-shadow: 0 8px 20px rgba(0,0,0,0.08);
 }
 
-thead {
+thead th {
     background-color: var(--cam-dam);
     color: var(--trang);
     padding: 9px 12px;
@@ -58,4 +59,20 @@ tbody tr:nth-child(even) {
 
 tbody td {
     border-bottom: 1px solid var(--mau-ke-ngang);
+}
+
+@media (max-width: 640px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .bo-cuc img {
+        display: block;
+        margin: 0 auto;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
 }
