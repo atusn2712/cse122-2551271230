@@ -1,5 +1,11 @@
 * { box-sizing: border-box; }
 
+:root {
+  --primary: #1565C0;
+  --primary-dark: #0d3f7a;
+  --bg-soft: #e3ebf5;
+}
+
 body {
   margin: 0;
   padding: 30px 16px;
@@ -22,7 +28,7 @@ body {
 
 /* Cột trái */
 .cot-trai {
-  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  background: linear-gradient(180deg, var(--primary), var(--primary-dark));
   color: #FFFFFF;
   padding: 36px 24px;
   text-align: center;
@@ -33,7 +39,7 @@ body {
   height: 110px;
   margin: 0 auto 16px;
   background: #FFFFFF;
-  color: #1565C0;
+  color: var(--primary);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -71,12 +77,12 @@ body {
   padding: 28px 32px;
 }
 
-.cot-phai h3 {
+.cot-phai h2 {
   margin: 0 0 10px;
-  color: #1565C0;
+  color: var(--primary);
   font-size: 16px;
   padding-bottom: 6px;
-  border-bottom: 2px solid #e3ebf5;
+  border-bottom: 2px solid var(--bg-soft);
 }
 
 .cot-phai section {
@@ -99,15 +105,25 @@ body {
 }
 
 .ky-nang li {
-  background: #e3ebf5;
-  color: #1565C0;
+  background: var(--bg-soft);
+  color: var(--primary);
   padding: 5px 14px;
   border-radius: 999px;
   font-size: 13px;
 }
 
 .lien-ket a {
-  color: #1565C0;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.lien-ket a:hover {
+  text-decoration: underline;
+}
+
+.lien-ket a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 @media (max-width: 700px) {
