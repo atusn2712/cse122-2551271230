@@ -1,10 +1,17 @@
 * { box-sizing: border-box; }
 
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+}
+
 body {
   margin: 0;
   padding: 30px 16px;
-  background: #0f172a;
-  color: #e2e8f0;
+  background: var(--bg);
+  color: var(--text);
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -24,7 +31,7 @@ body {
   margin: 0 0 24px;
   text-align: center;
   font-size: 13px;
-  color: #94a3b8;
+  color: var(--muted);
 }
 
 .luoi-anh {
@@ -35,7 +42,7 @@ body {
 
 figure {
   margin: 0;               /* xóa lề 40px mặc định của <figure> */
-  background: #1e293b;
+  background: var(--card);
   border-radius: 10px;
   overflow: hidden;
 }
@@ -50,9 +57,15 @@ figure img {
 figcaption {
   padding: 10px 12px;
   font-size: 13px;
-  color: #94a3b8;
+  color: var(--muted);
 }
 
 @media (max-width: 720px) {
   .luoi-anh { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .luoi-anh { grid-template-columns: 1fr; gap: 14px; }
+  figure img { height: 200px; }
+  figcaption { font-size: 12px; }
 }
