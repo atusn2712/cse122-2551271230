@@ -11,7 +11,7 @@ body {
     justify-content: center;
     margin: 0;
     padding: 24px;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Times New Roman", Times, serif;
 }
 
 .khung-tho {
@@ -47,4 +47,22 @@ hr {
     margin: 16px auto;
     border: 0;
     border-top: 1px solid var(--xanh);
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 12px;
+    }
+
+    .khung-tho {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .kho {
+        line-height: 1.6;
+    }
 }
