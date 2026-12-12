@@ -94,3 +94,18 @@ p::first-letter {
         font-size: 2.4rem;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --trang: #e8eef5;
+    }
+
+    body {
+        background: #0f172a;
+        color: #e8eef5;
+    }
+
+    .thanh-tieu-de {
+        color: #FFFFFF;
+    }
+}
