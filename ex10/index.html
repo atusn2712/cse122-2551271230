@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biểu mẫu liên hệ khách hàng: họ tên, email, số điện thoại, chủ đề và nội dung cần hỗ trợ.">
   <title>Liên hệ với chúng tôi</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -17,11 +18,11 @@
       <div class="dong-2-cot">
         <div class="truong">
           <label for="ho-ten">Họ và tên</label>
-          <input type="text" id="ho-ten" name="ho-ten" placeholder="Nguyễn Văn An">
+          <input type="text" id="ho-ten" name="ho-ten" placeholder="Nguyễn Văn An" required>
         </div>
         <div class="truong">
           <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn">
+          <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" required>
         </div>
       </div>
 
@@ -33,20 +34,20 @@
         <div class="truong">
           <label for="chu-de">Chủ đề</label>
           <select id="chu-de" name="chu-de">
-            <option>Hỏi về khoá học</option>
-            <option>Hỗ trợ kỹ thuật</option>
-            <option>Khác</option>
+            <option value="khoa-hoc">Hỏi về khoá học</option>
+            <option value="ho-tro">Hỗ trợ kỹ thuật</option>
+            <option value="khac">Khác</option>
           </select>
         </div>
       </div>
 
       <div class="truong">
         <label for="noi-dung">Nội dung</label>
-        <textarea id="noi-dung" name="noi-dung" rows="4" placeholder="Nhập nội dung cần liên hệ..."></textarea>
+        <textarea id="noi-dung" name="noi-dung" rows="4" placeholder="Nhập nội dung cần liên hệ..." required></textarea>
       </div>
 
       <div class="dong-checkbox">
-        <input type="checkbox" id="dong-y" name="dong-y" checked>
+        <input type="checkbox" id="dong-y" name="dong-y">
         <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
       </div>
 
