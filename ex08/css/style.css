@@ -175,3 +175,17 @@ a:focus-visible {
 @media (prefers-reduced-motion: reduce) { 
     html { scroll-behavior: auto; } 
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --line: #2b3c4f;
+    --sidebar: #16212d;
+    --text: #e3ebf3;
+  }
+
+  body { background: #0f172a; }
+  .page-shell { background: #1a2431; }
+  .sidebar h2 { color: #93a6ba; }
+  .story img { color: #93a6ba; }
+}
