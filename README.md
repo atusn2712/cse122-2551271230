@@ -48,6 +48,19 @@ Có thể dùng VS Code + extension **Live Server**: chuột phải vào `exNN/i
 - Mỗi bài một thư mục `exNN`, ảnh đặt trong `exNN/images/`.
 - Commit theo Conventional Commits: `feat:`, `style:`, `fix:`, `docs:`.
 
+## Ảnh giao diện
+
+| | | |
+|:--:|:--:|:--:|
+| **ex01** | **ex02** | **ex03** |
+| ![ex01](docs/screenshots/ex01.png) | ![ex02](docs/screenshots/ex02.png) | ![ex03](docs/screenshots/ex03.png) |
+| **ex04** | **ex05** | **ex06** |
+| ![ex04](docs/screenshots/ex04.png) | ![ex05](docs/screenshots/ex05.png) | ![ex06](docs/screenshots/ex06.png) |
+| **ex07** | **ex08** | **ex09** |
+| ![ex07](docs/screenshots/ex07.png) | ![ex08](docs/screenshots/ex08.png) | ![ex09](docs/screenshots/ex09.png) |
+| **ex10** | **ex11** | |
+| ![ex10](docs/screenshots/ex10.png) | ![ex11](docs/screenshots/ex11.png) | |
+
 ## Tác giả
 
 - **Tuấn** – sinh viên CSE122.
