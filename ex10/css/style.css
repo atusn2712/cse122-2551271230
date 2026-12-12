@@ -1,11 +1,18 @@
 * { box-sizing: border-box; }
 
+:root {
+  --primary: #0f766e;
+  --border: #e2e8f0;
+  --text: #1e293b;
+  --bg: #eef2f7;
+}
+
 body {
   margin: 0;
   padding: 30px 16px;
-  background: #eef2f7;
+  background: var(--bg);
   font-family: Arial, Helvetica, sans-serif;
-  color: #1e293b;
+  color: var(--text);
 }
 
 .the-form {
@@ -19,7 +26,7 @@ body {
 }
 
 .the-form header {
-  background: #0f766e;
+  background: var(--primary);
   color: #FFFFFF;
   padding: 20px 26px;
 }
@@ -73,8 +80,8 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-  outline: 2px solid #0f766e;
-  border-color: #0f766e;
+  outline: 2px solid var(--primary);
+  border-color: var(--primary);
 }
 
 textarea {
@@ -103,15 +110,40 @@ button {
 }
 
 .nut-gui {
-  background: #0f766e;
+  background: var(--primary);
   color: #FFFFFF;
 }
 
 .nut-nhap-lai {
-  background: #e2e8f0;
+  background: var(--border);
   color: #334155;
 }
 
 @media (max-width: 560px) {
   .dong-2-cot { grid-template-columns: 1fr; gap: 0; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --text: #e2e8f0;
+  }
+
+  .the-form {
+    background: #1a2431;
+  }
+
+  .truong label {
+    color: #cbd5e1;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  select,
+  textarea {
+    background: #0f1b28;
+    color: var(--text);
+    border-color: #334155;
+  }
 }
