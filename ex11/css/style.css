@@ -15,26 +15,26 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.thu-vien {
+.gallery {
   width: 1000px;
   max-width: 100%;
   margin: 0 auto;
 }
 
-.thu-vien h1 {
+.gallery h1 {
   margin: 0 0 6px;
   text-align: center;
   font-size: 26px;
 }
 
-.mo-ta {
+.gallery-desc {
   margin: 0 0 24px;
   text-align: center;
   font-size: 13px;
   color: var(--muted);
 }
 
-.luoi-anh {
+.photo-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
@@ -61,11 +61,11 @@ figcaption {
 }
 
 @media (max-width: 720px) {
-  .luoi-anh { grid-template-columns: repeat(2, 1fr); }
+  .photo-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 480px) {
-  .luoi-anh { grid-template-columns: 1fr; gap: 14px; }
+  .photo-grid { grid-template-columns: 1fr; gap: 14px; }
   figure img { height: 200px; }
   figcaption { font-size: 12px; }
 }
