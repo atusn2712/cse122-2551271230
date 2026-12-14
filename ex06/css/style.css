@@ -17,7 +17,7 @@ h1 {
     font-size: 26px;
 }
 
-.bo-cuc {
+.layout {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
@@ -36,16 +36,15 @@ thead th {
     padding: 9px 12px;
 }
 
-.cot-thu-tu {
+.index-column {
     width: 60px;
 }
 
-
-.cot-mon-an {
+.dish-column {
     text-align: left;
 }
 
-.so-thu-tu {
+.row-number {
     text-align: center;
 }
 
@@ -62,12 +61,12 @@ tbody td {
 }
 
 @media (max-width: 640px) {
-    .bo-cuc {
+    .layout {
         grid-template-columns: 1fr;
         gap: 16px;
     }
 
-    .bo-cuc img {
+    .layout img {
         display: block;
         margin: 0 auto;
     }

@@ -16,7 +16,7 @@ body {
     background: linear-gradient(180deg, var(--xanh-nhat), var(--xanh-bien));
 }
 
-.bai-viet {
+.article-card {
     width: 820px;
     max-width: 100%;
     box-sizing: border-box;
@@ -33,7 +33,7 @@ h1 {
     color: var(--xanh-dam);
 }
 
-.sapo {
+.lead {
     margin: 0 0 18px;
     padding: 14px 18px;
     background: var(--xanh-dam);
@@ -42,14 +42,14 @@ h1 {
     border-radius: 6px;
 }
 
-.than-bai {
+.body-text {
     margin: 0 0 14px;
     line-height: 1.6;
     text-align: justify;
 }
 
 /* Chữ cái đầu rơi (drop cap) */
-.than-bai::first-letter {
+.body-text::first-letter {
     float: left;
     padding: 0.1rem 0.4rem 0 0;
     font-size: 3rem;
@@ -58,7 +58,7 @@ h1 {
     color: var(--xanh-dam);
 }
 
-.anh-noi {
+.feature-image {
     float: right;
     width: 260px;
     margin: 0 0 12px 18px;
@@ -66,7 +66,7 @@ h1 {
 }
 
 @media (max-width: 600px) {
-    .anh-noi {
+    .feature-image {
         float: none;
         display: block;
         width: 100%;
