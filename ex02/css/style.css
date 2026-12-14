@@ -35,7 +35,7 @@ p {
     text-align: justify;
 }
 
-.anh-noi {
+.tour-image {
     float: right;
     width: 260px;
     margin: 0 0 14px 18px;
@@ -47,7 +47,7 @@ p {
     .banner {
         padding: 20px;
     }
-    .anh-noi {
+    .tour-image {
         float: none;
         display: block;
         width: 100%;

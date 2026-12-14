@@ -19,7 +19,7 @@ h1 span {
     font-size: 0.7em;
 }
 
-.noi-dung {
+.content {
     max-width: 794px;
     margin: 0 auto;
     padding: 0 16px;
@@ -34,7 +34,7 @@ p {
     line-height: 1.9;
 }
 
-.anhbanner {
+.banner-image {
     display: block;
     width: 100%;
     height: 280px;
@@ -52,7 +52,7 @@ p::first-letter {
     padding: 0.1rem 0.35rem 0 0;
 }
 
-.thanh-tieu-de {
+.subheading-bar {
     background: var(--xanh-da-troi);
     color: var(--trang);
     text-align: right;
@@ -72,15 +72,15 @@ p::first-letter {
         font-size: 0.75em;
     }
 
-    .noi-dung {
+    .content {
         padding: 0 12px;
     }
 
-    .anhbanner {
+    .banner-image {
         height: 180px;
     }
 
-    .thanh-tieu-de {
+    .subheading-bar {
         font-size: 14px;
         padding: 6px 12px;
     }
