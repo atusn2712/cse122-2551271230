@@ -63,6 +63,6 @@ Có thể dùng VS Code + extension **Live Server**: chuột phải vào `exNN/i
 
 ## Tác giả
 
-- **Tuấn** – sinh viên CSE122.
+- **Tuấn** – sinh viên CSE122, MSSV: 2551271230.
 - GitHub: [@atusn2712](https://github.com/atusn2712)
 - Email: tuanpanh27@gmail.com
