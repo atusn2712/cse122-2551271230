@@ -36,6 +36,15 @@ python -m http.server 8000
 
 Có thể dùng VS Code + extension **Live Server**: chuột phải vào `exNN/index.html` → *Open with Live Server*.
 
+## Kiểm tra tĩnh
+
+```bash
+# quét các bài được chọn (bỏ trống tham số sẽ quét tất cả exNN)
+node tools/check-exercises.mjs ex08 ex09 ex10 ex11
+# xuất kết quả dạng JSON để đối chiếu
+node tools/check-exercises.mjs --json ex08 ex09 ex10 ex11
+```
+
 ## Công nghệ
 
 - HTML5: thẻ ngữ nghĩa `header`, `main`, `article`, `section`, `figure`, `footer`.
