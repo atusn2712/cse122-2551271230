@@ -18,7 +18,7 @@ body {
     color: var(--trang);
     background: linear-gradient(160deg, var(--vang-1), var(--vang-2));
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-    overflow: hidden; 
+    overflow: hidden;
 }
 
 h1 {

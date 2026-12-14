@@ -23,7 +23,7 @@ h1 {
     gap: 24px;
 }
 
-table { 
+table {
     border-collapse: collapse;
     width: 100%;
     background-color: var(--trang);
@@ -50,11 +50,11 @@ thead th {
 }
 
 tbody tr:nth-child(odd) {
-    background-color: var(--trang);   
+    background-color: var(--trang);
 }
 
 tbody tr:nth-child(even) {
-    background-color: var(--kem-nhat); 
+    background-color: var(--kem-nhat);
 }
 
 tbody td {
