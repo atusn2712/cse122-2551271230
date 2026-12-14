@@ -131,14 +131,9 @@ a:focus-visible {
 .story img {
     display: block;
     width: 140px;
-    height: 120px;
-    object-fit: contain;
+    height: auto;
     color: #657386;
     font-size: 12px;
-}
-
-.text-story {
-    min-height: 110px;
 }
 
 .back-top {
@@ -169,7 +164,7 @@ a:focus-visible {
 
 @media (max-width: 420px) {
   .story { grid-template-columns: minmax(0, 1fr) 100px; gap: 10px; min-height: 128px; }
-  .story img { width: 100px; height: 100px; }
+  .story img { width: 100px; height: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
