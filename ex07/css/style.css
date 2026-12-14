@@ -1,62 +1,94 @@
-    :root {
-        --do: #C8102E;
-        --hong-nhat: #FBE3E8;
-        --trang: #FFFFFF;
+:root {
+    --red: #C8102E;
+    --light-pink: #FBE3E8;
+    --white: #FFFFFF;
+    --text: #000000;
+    --border-color: #C8102E;
+    --space-xs: 7px;
+    --space-sm: 14px;
+    --space-md: 20px;
+    --space-lg: 24px;
+    --font-title: 20px;
+    --font-body: 16px;
+}
+
+.promo-wrapper {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: var(--white);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.main-title {
+    background-color: var(--red);
+    color: var(--white);
+    padding: var(--space-sm);
+    text-align: center;
+    font-size: var(--font-title);
+    font-weight: bold;
+}
+
+.sub-banner {
+    background-color: var(--light-pink);
+    color: var(--red);
+    font-weight: 700;
+    padding: var(--space-xs);
+    text-align: center;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: var(--space-lg);
+    padding: var(--space-md) var(--space-lg);
+}
+
+.divider {
+    background-color: var(--border-color);
+}
+
+.shampoo-img {
+    float: right;
+    width: 40%;
+    height: auto;
+    margin: 0 0 12px 16px;
+}
+
+.square-list {
+    margin: 0;
+    padding-left: 22px;
+    list-style-type: "□ ";
+    color: var(--red);
+    font-size: var(--font-body);
+    font-weight: bold;
+}
+
+.square-list > li {
+    margin-bottom: var(--space-sm);
+}
+
+.dot-list {
+    margin: 6px 0 0;
+    padding-left: 18px;
+    list-style-type: disc;
+    color: var(--text);
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .two-columns {
+        grid-template-columns: 1fr;
+        gap: var(--space-sm);
+        padding: 16px;
     }
 
-    .khung-km {
-        width: 860px;
-        margin: 0 auto;
-        max-width: 100%;
-        background-color: var(--trang);
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    .divider {
+        display: none;
     }
 
-    header {
-        background-color: var(--do);
-        color: var(--trang);
-        padding: 14px;
-        text-align: center;
-        font-size: 20px;
-        font-weight: bold;
+    .shampoo-img {
+        max-width: 150px;
     }
-
-    .dai-phu {
-        background-color: var(--hong-nhat);
-        color: var(--do);
-        font-weight: 700;
-        padding: 7px;
-        text-align: center;
-    }
-
-    .bo-cuc-2-cot {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 24px;
-        padding: 20px 24px;
-    }
-
-    .vach-ke {
-        border-right: 1px solid var(--do);
-        padding-right: 10px;
-    }
-
-    .anh-dau-goi {
-        float: right;
-        width: 40%;
-        height: auto;
-        margin: 0 0 12px 16px;
-    }
-
-    ul.td-vuong {
-        list-style-type: "□ ";
-        color: var(--do);
-        font-size: 16px;
-        font-weight: bold;
-    }
-
-    ul.td-tron {
-        list-style-type: disc;
-        line-height: 1.5;
-    }
-
+}
