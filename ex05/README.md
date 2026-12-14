@@ -46,5 +46,5 @@ Trang gồm hai cột: cột trái là ảnh hoa hồng, cột phải gồm mụ
 
 ## Tác giả
 
-- **Tuấn** – sinh viên học phần Phát triển ứng dụng web cơ bản (CSE122).
+- **Tuấn** – sinh viên học phần Phát triển ứng dụng web cơ bản (CSE122), MSSV: 2551271230.
 - GitHub: [atusn2712](https://github.com/atusn2712)
