@@ -18,6 +18,7 @@ cse122-<ma-sinh-vien>/
 ├── ex10/          Trang liên hệ
 ├── ex11/          Thư viện ảnh Việt Nam
 ├── ex12/          Ứng dụng in lịch tờ theo Ngày – Tháng – Năm
+├── ex13/          Đồng hồ số điện tử thời gian thực
 └── .gitignore
 ```
 
@@ -71,6 +72,8 @@ node tools/check-exercises.mjs --json ex08 ex09 ex10 ex11
 | ![ex07](docs/screenshots/ex07.png) | ![ex08](docs/screenshots/ex08.png) | ![ex09](docs/screenshots/ex09.png) |
 | **ex10** | **ex11** | **ex12** |
 | ![ex10](docs/screenshots/ex10.png) | ![ex11](docs/screenshots/ex11.png) | ![ex12](docs/screenshots/ex12.png) |
+| **ex13** | | |
+| ![ex13](docs/screenshots/ex13.png) | | |
 
 ## Tác giả
 
