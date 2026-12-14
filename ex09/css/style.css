@@ -14,7 +14,7 @@ body {
   color: #333333;
 }
 
-.the-cv {
+.cv-card {
   width: 860px;
   max-width: 100%;
   margin: 0 auto;
@@ -26,8 +26,8 @@ body {
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
 }
 
-/* Cột trái */
-.cot-trai {
+/* Left column */
+.left-column {
   background: linear-gradient(180deg, var(--primary), var(--primary-dark));
   color: #FFFFFF;
   padding: 36px 24px;
@@ -48,19 +48,19 @@ body {
   font-weight: bold;
 }
 
-.cot-trai h1 {
+.left-column h1 {
   margin: 0 0 4px;
   font-size: 20px;
 }
 
-.chuc-danh {
+.job-title {
   margin: 0 0 28px;
   font-size: 13px;
   font-style: italic;
   opacity: 0.9;
 }
 
-.lien-he {
+.contact-list {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -68,16 +68,16 @@ body {
   font-size: 13px;
 }
 
-.lien-he li {
+.contact-list li {
   margin-bottom: 10px;
 }
 
-/* Cột phải */
-.cot-phai {
+/* Right column */
+.right-column {
   padding: 28px 32px;
 }
 
-.cot-phai h2 {
+.right-column h2 {
   margin: 0 0 10px;
   color: var(--primary);
   font-size: 16px;
@@ -85,17 +85,17 @@ body {
   border-bottom: 2px solid var(--bg-soft);
 }
 
-.cot-phai section {
+.right-column section {
   margin-bottom: 20px;
 }
 
-.cot-phai p {
+.right-column p {
   margin: 0;
   font-size: 14px;
   line-height: 1.6;
 }
 
-.ky-nang {
+.skill-list {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -104,7 +104,7 @@ body {
   gap: 8px;
 }
 
-.ky-nang li {
+.skill-list li {
   background: var(--bg-soft);
   color: var(--primary);
   padding: 5px 14px;
@@ -112,20 +112,20 @@ body {
   font-size: 13px;
 }
 
-.lien-ket a {
+.social-links a {
   color: var(--primary);
   text-decoration: none;
 }
 
-.lien-ket a:hover {
+.social-links a:hover {
   text-decoration: underline;
 }
 
-.lien-ket a:focus-visible {
+.social-links a:focus-visible {
   outline: 2px solid var(--primary);
   outline-offset: 2px;
 }
 
 @media (max-width: 700px) {
-  .the-cv { grid-template-columns: 1fr; }
+  .cv-card { grid-template-columns: 1fr; }
 }
