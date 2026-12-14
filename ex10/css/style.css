@@ -122,28 +122,3 @@ button {
 @media (max-width: 560px) {
   .form-row-2col { grid-template-columns: 1fr; gap: 0; }
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0f172a;
-    --text: #e2e8f0;
-  }
-
-  .contact-card {
-    background: #1a2431;
-  }
-
-  .field label {
-    color: #cbd5e1;
-  }
-
-  input[type="text"],
-  input[type="email"],
-  input[type="tel"],
-  select,
-  textarea {
-    background: #0f1b28;
-    color: var(--text);
-    border-color: #334155;
-  }
-}

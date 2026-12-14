@@ -41,11 +41,6 @@ p {
     border-radius: 8px;
     object-fit: cover;
     margin: 16px 0;
-    transition: transform 0.3s ease;
-}
-
-.anhbanner:hover {
-    transform: scale(1.02);
 }
 
 p::first-letter {
@@ -92,20 +87,5 @@ p::first-letter {
 
     p::first-letter {
         font-size: 2.4rem;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    :root {
-        --trang: #e8eef5;
-    }
-
-    body {
-        background: #0f172a;
-        color: #e8eef5;
-    }
-
-    .thanh-tieu-de {
-        color: #FFFFFF;
     }
 }

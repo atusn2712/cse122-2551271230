@@ -1,5 +1,4 @@
 :root {
-  color-scheme: light;
   --blue: #1668c1;
   --blue-dark: #1057a5;
   --line: #d9e8f7;
@@ -9,11 +8,6 @@
 
 * {
     box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 18px;
 }
 
 body {
@@ -165,22 +159,4 @@ a:focus-visible {
 @media (max-width: 420px) {
   .story { grid-template-columns: minmax(0, 1fr) 100px; gap: 10px; min-height: 128px; }
   .story img { width: 100px; height: auto; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --line: #2b3c4f;
-    --sidebar: #16212d;
-    --text: #e3ebf3;
-  }
-
-  body { background: #0f172a; }
-  .page-shell { background: #1a2431; }
-  .sidebar h2 { color: #93a6ba; }
-  .story img { color: #93a6ba; }
 }
