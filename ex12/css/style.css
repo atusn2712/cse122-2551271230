@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --red: #C62828;
+    --blue: #1565C0;
+    --border: #ccc;
+    --paper: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url("../images/Nen.gif") repeat;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.to-lich {
+    padding: 16px 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--paper);
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.nam {
+    color: var(--red);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.thang {
+    margin-top: 2px;
+    color: var(--blue);
+    font-size: 18px;
+}
+
+.ngay {
+    margin: 2px 0;
+    color: var(--red);
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.05;
+}
+
+.thu {
+    color: var(--blue);
+    font-size: 18px;
+}
+
+.chao {
+    margin: 16px 0;
+    color: var(--red);
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 12px;
+    border: 2px solid var(--blue);
+    border-radius: 8px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.field label {
+    font-size: 14px;
+    color: #333333;
+}
+
+input[type="number"] {
+    width: 66px;
+    padding: 6px 4px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: var(--paper);
+    font-family: inherit;
+    font-size: 15px;
+    text-align: center;
+}
+
+#year {
+    width: 82px;
+}
+
+button {
+    width: 64px;
+    padding: 10px 8px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--blue);
+    color: var(--paper);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.25;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0D47A1;
+}
+
+input:focus,
+button:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px;
+    }
+
+    .khung-bai {
+        width: 100%;
+        padding: 18px;
+    }
+
+    form {
+        flex-wrap: wrap;
+    }
+
+    button {
+        width: auto;
+        min-width: 76px;
+    }
+}

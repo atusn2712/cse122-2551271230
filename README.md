@@ -1,6 +1,6 @@
 # CSE122 – Bài tập HTML5 và CSS
 
-Repository chứa các bài thực hành môn **Phát triển ứng dụng web cơ bản (CSE122)**, chương 1: HTML5 Cơ Bản & Thẻ Ngữ Nghĩa. Mỗi thư mục `exNN` là một bài độc lập, viết bằng HTML5 và CSS thuần, không dùng thư viện ngoài.
+Repository chứa các bài thực hành môn **Phát triển ứng dụng web cơ bản (CSE122)**, gồm chương 1 (HTML5 cơ bản & thẻ ngữ nghĩa) và chương 2 (Lập trình tương tác với JavaScript). Mỗi thư mục `exNN` là một bài độc lập, dùng HTML5, CSS thuần và JavaScript thuần, không dùng thư viện ngoài.
 
 ## Cấu trúc thư mục
 
@@ -17,10 +17,11 @@ cse122-<ma-sinh-vien>/
 ├── ex09/          Hồ sơ cá nhân
 ├── ex10/          Trang liên hệ
 ├── ex11/          Thư viện ảnh Việt Nam
+├── ex12/          Ứng dụng in lịch tờ theo Ngày – Tháng – Năm
 └── .gitignore
 ```
 
-Mỗi bài giữ đúng cấu trúc bắt buộc: `exNN/index.html`, `exNN/css/style.css`, và `exNN/images/` nếu bài có ảnh.
+Mỗi bài giữ đúng cấu trúc bắt buộc: `exNN/index.html`, `exNN/css/style.css`, `exNN/images/` nếu bài có ảnh; từ `ex12` có thêm `exNN/js/script.js`.
 
 ## Cách chạy
 
@@ -49,7 +50,8 @@ node tools/check-exercises.mjs --json ex08 ex09 ex10 ex11
 
 - HTML5: thẻ ngữ nghĩa `header`, `main`, `article`, `section`, `figure`, `footer`.
 - CSS3: Flexbox, CSS Grid, biến CSS (`:root`), `float`, `object-fit`, media query.
-- Không dùng JavaScript, không dùng framework.
+- JavaScript thuần (ES6): `Date`, `Intl.DateTimeFormat`, xử lý sự kiện `submit` với `preventDefault()`.
+- Không dùng framework hay thư viện ngoài.
 
 ## Quy ước
 
@@ -67,8 +69,8 @@ node tools/check-exercises.mjs --json ex08 ex09 ex10 ex11
 | ![ex04](docs/screenshots/ex04.png) | ![ex05](docs/screenshots/ex05.png) | ![ex06](docs/screenshots/ex06.png) |
 | **ex07** | **ex08** | **ex09** |
 | ![ex07](docs/screenshots/ex07.png) | ![ex08](docs/screenshots/ex08.png) | ![ex09](docs/screenshots/ex09.png) |
-| **ex10** | **ex11** | |
-| ![ex10](docs/screenshots/ex10.png) | ![ex11](docs/screenshots/ex11.png) | |
+| **ex10** | **ex11** | **ex12** |
+| ![ex10](docs/screenshots/ex10.png) | ![ex11](docs/screenshots/ex11.png) | ![ex12](docs/screenshots/ex12.png) |
 
 ## Tác giả
 
