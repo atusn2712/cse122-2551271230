@@ -1,0 +1,10 @@
+{
+  "name": "cse122-2551271230",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài tập HTML5 và CSS môn CSE122 - Phát triển ứng dụng web cơ bản",
+  "scripts": {
+    "check": "node tools/check-exercises.mjs",
+    "check:json": "node tools/check-exercises.mjs --json"
+  }
+}
