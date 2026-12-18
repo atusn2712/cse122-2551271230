@@ -47,6 +47,14 @@ node tools/check-exercises.mjs ex08 ex09 ex10 ex11
 node tools/check-exercises.mjs --json ex08 ex09 ex10 ex11
 ```
 
+## Bài 12 – In lịch tờ theo Ngày – Tháng – Năm
+
+- Tờ lịch bloc 4 dòng: Năm (đỏ `#C62828`, 14px), Tháng (xanh `#1565C0`, 18px), Số ngày (đỏ `#C62828`, 52px, in đậm), Thứ trong tuần (xanh `#1565C0`, 18px).
+- Thứ được tính từ `new Date(year, monthIndex, day)` và định dạng bằng `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`.
+- Lời chào in nghiêng màu `#C62828` theo giờ máy: sáng (trước 12h), chiều (12h–17h), tối (từ 18h).
+- Biểu mẫu viền xanh 2px `#1565C0` gồm 3 ô nhập số và nút “In lịch”; sự kiện `submit` dùng `event.preventDefault()` nên cập nhật ngay mà không tải lại trang.
+- Ngày không tồn tại (ví dụ 31/02) bị chặn bằng thông báo lỗi thay vì tự cuộn sang tháng sau.
+
 ## Công nghệ
 
 - HTML5: thẻ ngữ nghĩa `header`, `main`, `article`, `section`, `figure`, `footer`.
