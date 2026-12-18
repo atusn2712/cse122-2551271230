@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #FFFFFF;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cong-thong-tin {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr) 160px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    min-height: 100vh;
+}
+
+.banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 20px;
+    background: linear-gradient(rgba(198, 40, 40, 0.94), rgba(198, 40, 40, 0.94)),
+        url("../images/banner.jpg") center / cover;
+    color: #FFFFFF;
+}
+
+.logo {
+    display: block;
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.menu {
+    grid-area: menu;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(#C62828, #8E0000);
+}
+
+.menu a {
+    padding: 12px 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    color: #FFFFFF;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.main {
+    grid-area: main;
+    padding: 20px 24px;
+}
+
+.main h2 {
+    margin: 0 0 12px;
+    color: #C62828;
+    font-size: 22px;
+}
+
+.highlight-bar {
+    margin: 0 0 16px;
+    padding: 10px 16px;
+    background: #FFE082;
+    font-size: 14px;
+}
+
+.content-box {
+    padding: 16px 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+}
+
+.content-box p {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+.content-box .centered {
+    margin: 0;
+    text-align: center;
+}
+
+.qc {
+    grid-area: qc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 12px;
+}
+
+.qc img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .cong-thong-tin {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner h1 {
+        font-size: 20px;
+    }
+
+    .qc {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
