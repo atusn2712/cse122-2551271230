@@ -3,48 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ứng dụng máy tính bỏ túi đơn giản bằng HTML, CSS và JavaScript: thực hiện các phép tính cộng, trừ, nhân, chia, phần trăm và dấu ngoặc.">
+    <meta name="description" content="Ứng dụng máy tính bỏ túi đơn giản bằng HTML, CSS và JavaScript: thực hiện các phép tính cộng, trừ, nhân, chia, chia lấy dư và dấu ngoặc.">
     <title>Máy tính bỏ túi đơn giản</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <main>
-        <h1 class="sr-only">Máy tính bỏ túi đơn giản</h1>
+        <h1 class="an-tieu-de">Máy tính bỏ túi đơn giản</h1>
 
         <div class="may-tinh">
             <div class="man-hinh">
                 <div class="phep-tinh" id="phep-tinh"></div>
-                <div class="ket-qua" id="ket-qua">0</div>
+                <div class="ket-qua" id="ket-qua" role="status" aria-atomic="true" aria-label="Kết quả">0</div>
             </div>
 
-            <div class="ban-phim">
-                <button type="button" class="nut nut-xoa" data-action="clear">C</button>
-                <button type="button" class="nut nut-phep" data-action="paren">( )</button>
-                <button type="button" class="nut nut-phep" data-value="%">%</button>
-                <button type="button" class="nut nut-phep" data-value="÷">÷</button>
+            <div class="ban-phim" role="group" aria-label="Bàn phím máy tính">
+                <button type="button" class="nut nut-xoa" data-action="clear" aria-label="Xóa tất cả">C</button>
+                <button type="button" class="nut nut-phep" data-action="paren" aria-label="Mở hoặc đóng ngoặc">( )</button>
+                <button type="button" class="nut nut-phep" data-value="%" aria-label="Chia lấy dư">%</button>
+                <button type="button" class="nut nut-phep" data-value="÷" aria-label="Chia">÷</button>
 
                 <button type="button" class="nut nut-so" data-value="7">7</button>
                 <button type="button" class="nut nut-so" data-value="8">8</button>
                 <button type="button" class="nut nut-so" data-value="9">9</button>
-                <button type="button" class="nut nut-phep" data-value="×">×</button>
+                <button type="button" class="nut nut-phep" data-value="×" aria-label="Nhân">×</button>
 
                 <button type="button" class="nut nut-so" data-value="4">4</button>
                 <button type="button" class="nut nut-so" data-value="5">5</button>
                 <button type="button" class="nut nut-so" data-value="6">6</button>
-                <button type="button" class="nut nut-phep" data-value="−">−</button>
+                <button type="button" class="nut nut-phep" data-value="−" aria-label="Trừ">−</button>
 
                 <button type="button" class="nut nut-so" data-value="1">1</button>
                 <button type="button" class="nut nut-so" data-value="2">2</button>
                 <button type="button" class="nut nut-so" data-value="3">3</button>
-                <button type="button" class="nut nut-phep" data-value="+">+</button>
+                <button type="button" class="nut nut-phep" data-value="+" aria-label="Cộng">+</button>
 
-                <button type="button" class="nut nut-so nut-zero" data-value="0">0</button>
-                <button type="button" class="nut nut-so" data-value=".">.</button>
-                <button type="button" class="nut nut-bang" data-action="equals">=</button>
+                <button type="button" class="nut nut-so nut-khong" data-value="0">0</button>
+                <button type="button" class="nut nut-so" data-value="." aria-label="Dấu thập phân">.</button>
+                <button type="button" class="nut nut-bang" data-action="equals" aria-label="Tính kết quả">=</button>
             </div>
         </div>
     </main>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

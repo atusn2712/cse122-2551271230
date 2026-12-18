@@ -1,4 +1,5 @@
 const formDangKy = document.getElementById('the-dk');
+const oMatKhau = document.getElementById('mat-khau');
 
 const truongDuLieu = [
     {
@@ -26,7 +27,7 @@ const truongDuLieu = [
                 return 'Vui lòng nhập email';
             }
 
-            if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+            if (!/^[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/i.test(email)) {
                 return 'Email không hợp lệ (cần đúng định dạng tên@tên-miền)';
             }
 
@@ -50,18 +51,22 @@ const truongDuLieu = [
                 return 'Vui lòng xác nhận mật khẩu';
             }
 
-            if (giaTri !== document.getElementById('mat-khau').value) {
+            if (giaTri !== oMatKhau.value) {
                 return 'Mật khẩu xác nhận không khớp';
             }
 
             return '';
         }
     }
-];
+].map((truong) => ({
+    ...truong,
+    input: document.getElementById(truong.id),
+    thongBao: document.getElementById(`tb-${truong.id}`)
+}));
+const truongXacNhan = truongDuLieu.find((truong) => truong.id === 'xac-nhan');
 
 function capNhatTruong(truong) {
-    const input = document.getElementById(truong.id);
-    const thongBao = document.getElementById(`tb-${truong.id}`);
+    const { input, thongBao } = truong;
     const loi = truong.kiemTra(input.value);
     input.setAttribute('aria-invalid', String(loi !== ''));
     input.setAttribute('aria-describedby', thongBao.id);
@@ -83,17 +88,11 @@ function capNhatTruong(truong) {
 }
 
 truongDuLieu.forEach((truong) => {
-    const input = document.getElementById(truong.id);
-
-    input.addEventListener('input', () => {
+    truong.input.addEventListener('input', () => {
         capNhatTruong(truong);
 
-        if (truong.id === 'mat-khau') {
-            const xacNhan = truongDuLieu.find((item) => item.id === 'xac-nhan');
-
-            if (document.getElementById('xac-nhan').value !== '') {
-                capNhatTruong(xacNhan);
-            }
+        if (truong.id === 'mat-khau' && truongXacNhan.input.value !== '') {
+            capNhatTruong(truongXacNhan);
         }
     });
 });

@@ -141,6 +141,19 @@ li.done .ten-viec {
     cursor: pointer;
 }
 
+button:focus-visible {
+    outline: 2px solid var(--purple);
+    outline-offset: 3px;
+}
+
+.nut-xoa:hover {
+    background: #fecaca;
+}
+
+.o-kiem:hover {
+    box-shadow: 0 0 0 2px var(--line);
+}
+
 .chan-trang {
     margin: 0;
     padding: 14px 24px 18px;

@@ -120,6 +120,10 @@ body {
     color: #FFFFFF;
 }
 
+.plan.hot .nut {
+    transform: translateY(10px);
+}
+
 .nut:hover {
     filter: brightness(0.96);
 }
@@ -134,7 +138,8 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .plan.hot {
+    .plan.hot,
+    .plan.hot .nut {
         transform: none;
     }
 }

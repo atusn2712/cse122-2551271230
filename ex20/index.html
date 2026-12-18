@@ -8,26 +8,26 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="lab">
-        <h1 class="sr-only">Phòng thí nghiệm hiệu ứng ảnh với CSS3 và SVG Filter</h1>
+    <main class="phong-thi-nghiem">
+        <h1 class="an-tieu-de">Phòng thí nghiệm hiệu ứng ảnh với CSS3 và SVG Filter</h1>
 
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-gray" checked>
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-xray">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-invert">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-fliph">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-flipv">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-glow">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-shadow">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-bold-shadow">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-drop-shadow">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-blur">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-wave">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-mask">
-        <input class="fx-input" type="radio" name="hieu-ung" id="fx-alpha">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-gray" checked>
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-xray">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-invert">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-fliph">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-flipv">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-glow">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-shadow">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-bold-shadow">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-drop-shadow">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-blur">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-wave">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-mask">
+        <input class="chon-hieu-ung" type="radio" name="hieu-ung" id="fx-alpha">
 
         <div class="khung-anh">
-            <img src="images/rose.gif" alt="Bó hoa hồng đỏ dùng để thử hiệu ứng ảnh" width="400" height="400" loading="lazy" decoding="async">
-            <p class="art-text">Special For You</p>
+            <img src="images/hoahong.gif" alt="Bó hoa hồng đỏ dùng để thử hiệu ứng ảnh" width="400" height="400" loading="lazy" decoding="async">
+            <p class="chu-nghe-thuat">Special For You</p>
         </div>
 
         <div class="thanh-nut">
@@ -46,7 +46,7 @@
             <label for="fx-alpha">Alpha</label>
         </div>
 
-        <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+        <svg class="bo-loc" width="0" height="0" aria-hidden="true" focusable="false">
             <filter id="song">
                 <feTurbulence type="fractalNoise" baseFrequency="0.02 0.09" numOctaves="2" seed="4" result="nhieu"></feTurbulence>
                 <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="14" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>

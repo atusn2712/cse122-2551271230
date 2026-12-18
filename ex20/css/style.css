@@ -19,7 +19,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.lab {
+.phong-thi-nghiem {
     width: 760px;
     max-width: 100%;
     padding: 28px 24px 26px;
@@ -27,7 +27,7 @@ body {
     border-radius: 12px;
 }
 
-.sr-only {
+.an-tieu-de {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -39,7 +39,7 @@ body {
     border: 0;
 }
 
-.fx-input {
+.chon-hieu-ung {
     position: absolute;
     opacity: 0;
     pointer-events: none;
@@ -64,7 +64,7 @@ body {
     transition: filter 0.45s ease, transform 0.45s ease, opacity 0.45s ease, clip-path 0.45s ease;
 }
 
-.art-text {
+.chu-nghe-thuat {
     margin: 12px 0 0;
     background: linear-gradient(90deg, #b8860b, #ffd700, #fff6b0, #ffd700, #b8860b);
     -webkit-background-clip: text;
@@ -128,12 +128,12 @@ body {
 #fx-mask:checked ~ .khung-anh img { filter: none; clip-path: circle(42% at 50% 50%); }
 #fx-alpha:checked ~ .khung-anh img { filter: none; opacity: 0.35; }
 
-.svg-defs {
+.bo-loc {
     position: absolute;
 }
 
 @media (max-width: 560px) {
-    .lab {
+    .phong-thi-nghiem {
         padding: 20px 14px;
     }
 
@@ -141,7 +141,7 @@ body {
         width: 170px;
     }
 
-    .art-text {
+    .chu-nghe-thuat {
         font-size: 21px;
     }
 

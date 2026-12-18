@@ -15,10 +15,11 @@ function capNhatDem() {
 }
 
 function veDanhSach() {
-    danhSach.innerHTML = '';
+    danhSach.replaceChildren();
 
     congViec.forEach((viec, index) => {
         const li = document.createElement('li');
+        li.dataset.index = index;
         li.className = viec.xong ? 'done' : '';
 
         const oKiem = document.createElement('button');
@@ -35,17 +36,7 @@ function veDanhSach() {
         nutXoa.type = 'button';
         nutXoa.className = 'nut-xoa';
         nutXoa.textContent = 'Xoá';
-
-        li.addEventListener('click', () => {
-            congViec[index].xong = !congViec[index].xong;
-            veDanhSach();
-        });
-
-        nutXoa.addEventListener('click', (event) => {
-            event.stopPropagation();
-            congViec.splice(index, 1);
-            veDanhSach();
-        });
+        nutXoa.setAttribute('aria-label', `Xoá công việc: ${viec.ten}`);
 
         li.append(oKiem, tenViec, nutXoa);
         danhSach.append(li);
@@ -54,14 +45,31 @@ function veDanhSach() {
     capNhatDem();
 }
 
-formNhap.addEventListener('submit', (event) => {
-    event.preventDefault();
+danhSach.addEventListener('click', (event) => {
+    const li = event.target.closest('li[data-index]');
+    if (!li) return;
 
-    const ten = oViecMoi.value.trim();
-
-    if (ten === '') {
+    const index = Number(li.dataset.index);
+    if (event.target.closest('.nut-xoa')) {
+        congViec.splice(index, 1);
+        veDanhSach();
+        const dongTiepTheo = danhSach.children[Math.min(index, congViec.length - 1)];
+        const phanTuNhanTieuDiem = dongTiepTheo ? dongTiepTheo.querySelector('.nut-xoa') : oViecMoi;
+        phanTuNhanTieuDiem.focus();
         return;
     }
+
+    const viec = congViec[index];
+    viec.xong = !viec.xong;
+    li.classList.toggle('done', viec.xong);
+    li.querySelector('.o-kiem').setAttribute('aria-pressed', String(viec.xong));
+    capNhatDem();
+});
+
+formNhap.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const ten = oViecMoi.value.trim();
+    if (ten === '') return;
 
     congViec.push({ ten, xong: false });
     oViecMoi.value = '';

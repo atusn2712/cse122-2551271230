@@ -23,14 +23,14 @@ function twoDigits(value) {
 
 function greetingFor(hour) {
     if (hour < 12) {
-        return 'Chào buổi sáng';
+        return 'Chào buổi sáng!';
     }
 
     if (hour < 18) {
-        return 'Chào buổi chiều';
+        return 'Chào buổi chiều!';
     }
 
-    return 'Chào buổi tối';
+    return 'Chào buổi tối!';
 }
 
 function updateClock() {
@@ -51,7 +51,10 @@ function updateClock() {
     });
     colonVisible = !colonVisible;
 
-    greetingOutput.textContent = greetingFor(hours);
+    const greeting = greetingFor(hours);
+    if (greetingOutput.textContent !== greeting) {
+        greetingOutput.textContent = greeting;
+    }
     clockDisplay.setAttribute(
         'aria-label',
         `Đồng hồ ${twoDigits(hours)} giờ ${twoDigits(minutes)} phút ${twoDigits(seconds)} giây`

@@ -35,7 +35,7 @@ cse122-<ma-sinh-vien>/
 
 Mỗi bài có `exNN/index.html`, `exNN/css/style.css`, cùng `exNN/images/` nếu dùng ảnh. Các bài ex12–ex17 và ex22 có thêm `exNN/js/script.js`; ex18–ex21, ex23–ex24 dùng HTML/CSS thuần theo đề.
 
-Máy tính ex15 phân tích biểu thức theo thứ tự ưu tiên, không dùng `eval` hay `Function`; phím `%` là phép chia lấy dư. Các bài ảnh dùng tài nguyên gốc được cung cấp, đổi tên bản sao sang tiếng Anh/chữ thường. Ex24 giữ đúng nội dung “Bootstrap 6” nhưng không nạp thư viện Bootstrap.
+Máy tính ex15 phân tích biểu thức theo thứ tự ưu tiên, không dùng `eval` hay `Function`; phím `%` là phép chia lấy dư. Các bài ex14–ex24 dùng tài nguyên gốc được cung cấp và giữ nguyên tên ảnh theo đề, kể cả chữ hoa/chữ thường. Ex24 giữ đúng nội dung “Bootstrap 6” nhưng không nạp thư viện Bootstrap.
 
 ## Cách chạy
 
@@ -77,7 +77,7 @@ node tools/check-exercises.mjs --json ex08 ex09 ex10 ex11
 
 ## Quy ước
 
-- Thư mục và tệp đặt tên tiếng Anh, chữ thường, nối bằng dấu gạch ngang.
+- Thư mục và tệp mã nguồn đặt tên tiếng Anh, chữ thường, nối bằng dấu gạch ngang; tên ảnh giữ đúng tên được chỉ định trong đề.
 - Mỗi bài một thư mục `exNN`, ảnh đặt trong `exNN/images/`.
 - Commit theo Conventional Commits: `feat:`, `style:`, `fix:`, `docs:`.
 

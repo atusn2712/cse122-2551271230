@@ -1,21 +1,21 @@
 const kyQuan = [
     {
         ten: 'Vịnh Hạ Long',
-        anh: 'images/1-ha-long-bay.jpg',
+        anh: 'images/1-vinh-ha-long.jpg',
         rong: 1280,
         cao: 855,
         moTa: 'Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.'
     },
     {
         ten: 'Hang Sơn Đoòng',
-        anh: 'images/2-son-doong-cave.jpg',
+        anh: 'images/2-son-doong.jpg',
         rong: 768,
         cao: 1024,
         moTa: 'Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.'
     },
     {
         ten: 'Thác Bản Giốc',
-        anh: 'images/3-ban-gioc-waterfall.jpg',
+        anh: 'images/3-thac-ban-gioc.jpg',
         rong: 1280,
         cao: 960,
         moTa: 'Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.'
@@ -36,7 +36,7 @@ const kyQuan = [
     },
     {
         ten: 'Động Phong Nha',
-        anh: 'images/6-phong-nha-cave.jpg',
+        anh: 'images/6-phong-nha.jpg',
         rong: 1280,
         cao: 763,
         moTa: 'Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.'

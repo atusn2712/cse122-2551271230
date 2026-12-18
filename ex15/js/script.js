@@ -130,6 +130,7 @@ document.addEventListener('keydown', (event) => {
         event.preventDefault();
         themGiaTri(phep[phim] || phim);
     } else if (phim === 'Enter' || phim === '=') {
+        if (phim === 'Enter' && event.target instanceof HTMLButtonElement) return;
         event.preventDefault();
         tinhKetQua();
     } else if (phim === 'Backspace') {
