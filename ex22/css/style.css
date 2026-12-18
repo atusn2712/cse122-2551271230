@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+}
+
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--nen);
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.khung {
+    width: 720px;
+    max-width: 100%;
+    padding: 24px;
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    background: var(--nen);
+    transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.thanh-dau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.thanh-dau h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.cong-gat {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    flex-shrink: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 16px;
+    background: #cbd5e1;
+    cursor: pointer;
+    transition: background-color 0.35s ease;
+}
+
+.cong-gat .nut-tron {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    transition: transform 0.35s ease;
+}
+
+.cong-gat[aria-checked="true"] {
+    background: var(--nhan);
+}
+
+.cong-gat[aria-checked="true"] .nut-tron {
+    transform: translateX(32px);
+}
+
+.cong-gat:focus-visible {
+    outline: 2px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+.the {
+    margin-bottom: 14px;
+    padding: 16px 18px;
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+    background: var(--the);
+    transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.the h2 {
+    margin: 0 0 6px;
+    color: var(--nhan);
+    font-size: 16px;
+    transition: color 0.35s ease;
+}
+
+.the p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--vien);
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 13px;
+    transition: background-color 0.35s ease;
+}
+
+.ghi-chu {
+    margin: 18px 0 0;
+    font-size: 13px;
+    opacity: 0.75;
+}
+
+@media (max-width: 480px) {
+    .khung {
+        padding: 18px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 20px;
+    }
+}
