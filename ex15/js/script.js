@@ -83,7 +83,7 @@ function themGiaTri(giaTri) {
         if (!soCuoi) bieuThuc += cuoi === ')' ? '×0' : '0';
     }
     if (giaTri === '(' && /[\d)]/.test(cuoi)) bieuThuc += '×';
-    if (giaTri === ')' && (!/[\d)]/.test(cuoi)
+    if (giaTri === ')' && (!/[\d.)]/.test(cuoi)
         || (bieuThuc.match(/\(/g) || []).length <= (bieuThuc.match(/\)/g) || []).length)) return;
     if (/\d/.test(giaTri) && cuoi === ')') bieuThuc += '×';
     bieuThuc += giaTri;
@@ -93,7 +93,7 @@ function themGiaTri(giaTri) {
 function themNgoac() {
     const mo = (bieuThuc.match(/\(/g) || []).length;
     const dong = (bieuThuc.match(/\)/g) || []).length;
-    themGiaTri(mo > dong && /[\d)]$/.test(bieuThuc) ? ')' : '(');
+    themGiaTri(mo > dong && /[\d.)]$/.test(bieuThuc) ? ')' : '(');
 }
 
 function tinhKetQua() {
