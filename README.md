@@ -1,6 +1,6 @@
-# CSE122 – Bài tập HTML5 và CSS
+# CSE122 – Bài tập HTML5, CSS và JavaScript
 
-Repository chứa các bài thực hành môn **Phát triển ứng dụng web cơ bản (CSE122)**, gồm chương 1 (HTML5 cơ bản & thẻ ngữ nghĩa) và chương 2 (Lập trình tương tác với JavaScript). Mỗi thư mục `exNN` là một bài độc lập, dùng HTML5, CSS thuần và JavaScript thuần, không dùng thư viện ngoài.
+Repository chứa các bài thực hành môn **Phát triển ứng dụng web cơ bản (CSE122)**, gồm chương 1 (HTML5 cơ bản & thẻ ngữ nghĩa), chương 2 (Lập trình tương tác với JavaScript) và chương 3 (CSS3 hiện đại — bố cục & hiệu ứng nâng cao). Mỗi thư mục `exNN` là một bài độc lập, dùng HTML5, CSS thuần và JavaScript thuần, không dùng thư viện ngoài.
 
 ## Cấu trúc thư mục
 
@@ -19,10 +19,23 @@ cse122-<ma-sinh-vien>/
 ├── ex11/          Thư viện ảnh Việt Nam
 ├── ex12/          Ứng dụng in lịch tờ theo Ngày – Tháng – Năm
 ├── ex13/          Đồng hồ số điện tử thời gian thực
+├── ex14/          6 kỳ quan thiên nhiên Việt Nam
+├── ex15/          Máy tính bỏ túi đơn giản
+├── ex16/          Danh sách việc cần làm
+├── ex17/          Kiểm tra dữ liệu biểu mẫu
+├── ex18/          Bông điên điển & Hương vị miền Nam
+├── ex19/          Mũi Né – Huyền bí và quyến rũ
+├── ex20/          Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG
+├── ex21/          Cổng thông tin 4 vùng CSS Grid Areas
+├── ex22/          Chuyển đổi giao diện Sáng / Tối
+├── ex23/          Thư viện ảnh Hover Zoom
+├── ex24/          Bảng giá khoá học 3 gói
 └── .gitignore
 ```
 
-Mỗi bài giữ đúng cấu trúc bắt buộc: `exNN/index.html`, `exNN/css/style.css`, `exNN/images/` nếu bài có ảnh; từ `ex12` có thêm `exNN/js/script.js`.
+Mỗi bài có `exNN/index.html`, `exNN/css/style.css`, cùng `exNN/images/` nếu dùng ảnh. Các bài ex12–ex17 và ex22 có thêm `exNN/js/script.js`; ex18–ex21, ex23–ex24 dùng HTML/CSS thuần theo đề.
+
+Máy tính ex15 phân tích biểu thức theo thứ tự ưu tiên, không dùng `eval` hay `Function`; phím `%` là phép chia lấy dư. Các bài ảnh dùng tài nguyên gốc được cung cấp, đổi tên bản sao sang tiếng Anh/chữ thường. Ex24 giữ đúng nội dung “Bootstrap 6” nhưng không nạp thư viện Bootstrap.
 
 ## Cách chạy
 
@@ -80,8 +93,14 @@ node tools/check-exercises.mjs --json ex08 ex09 ex10 ex11
 | ![ex07](docs/screenshots/ex07.png) | ![ex08](docs/screenshots/ex08.png) | ![ex09](docs/screenshots/ex09.png) |
 | **ex10** | **ex11** | **ex12** |
 | ![ex10](docs/screenshots/ex10.png) | ![ex11](docs/screenshots/ex11.png) | ![ex12](docs/screenshots/ex12.png) |
-| **ex13** | | |
-| ![ex13](docs/screenshots/ex13.png) | | |
+| **ex13** | **ex14** | **ex15** |
+| ![ex13](docs/screenshots/ex13.png) | ![ex14](docs/screenshots/ex14.png) | ![ex15](docs/screenshots/ex15.png) |
+| **ex16** | **ex17** | **ex18** |
+| ![ex16](docs/screenshots/ex16.png) | ![ex17](docs/screenshots/ex17.png) | ![ex18](docs/screenshots/ex18.png) |
+| **ex19** | **ex20** | **ex21** |
+| ![ex19](docs/screenshots/ex19.png) | ![ex20](docs/screenshots/ex20.png) | ![ex21](docs/screenshots/ex21.png) |
+| **ex22** | **ex23** | **ex24** |
+| ![ex22](docs/screenshots/ex22.png) | ![ex23](docs/screenshots/ex23.png) | ![ex24](docs/screenshots/ex24.png) |
 
 ## Tác giả
 
